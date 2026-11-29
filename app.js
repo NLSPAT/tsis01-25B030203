@@ -26,7 +26,12 @@ async function setLanguage(next) {
       return [el,value];
     });
     // Retain the visible section when translated text changes the height above it.
-    const section = [...document.querySelectorAll('main section')].reverse().find(el => el.getBoundingClientRect().top <= 170);
+    const header = document.querySelector('.topbar');
+    const headerBottom = getComputedStyle(header).position === 'sticky'
+      ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+    const atTop = window.scrollY <= 2;
+    const section = atTop ? null : [...document.querySelectorAll('main section')].reverse()
+      .find(el => el.getBoundingClientRect().top <= headerBottom + 20);
     const sectionTop = section?.getBoundingClientRect().top;
     updates.forEach(([el,value]) => {
       if (el.dataset.alt) el.alt = value;
@@ -40,7 +45,8 @@ async function setLanguage(next) {
     document.querySelectorAll('[data-lang]').forEach(el => el.setAttribute('aria-pressed',String(el.dataset.lang === next)));
     byId('language-status').textContent = '';
     renderResult();
-    if(section) window.scrollBy({top:section.getBoundingClientRect().top-sectionTop,behavior:'instant'});
+    if (atTop) window.scrollTo({top:0,behavior:'instant'});
+    else if (section) window.scrollBy({top:section.getBoundingClientRect().top-sectionTop,behavior:'instant'});
     try { localStorage.setItem('portfolio-language',next); } catch { /* storage optional */ }
   } catch {
     if (ticket === languageRequest) byId('language-status').textContent = (catalog || fallback).failure;

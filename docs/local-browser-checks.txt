@@ -1,0 +1,8 @@
+Static source checks — 2026-11-29
+PASS: Node.js JavaScript syntax check.
+PASS: 46 HTML translation bindings exist in all three catalogs.
+PASS: all internal anchor targets exist, IDs unique, local HTML asset references exist.
+PASS: no student ID in runtime text files.
+Runtime package size (all locales, uncompressed): 214,545 bytes; not a network measurement.
+BLOCKED: Chromium navigation rejected by managed browser policy. No visual, responsiveness, interaction or hosted acceptance PASS claimed.
+Manual and deployed checks remain NOT RUN in test-traceability.csv.

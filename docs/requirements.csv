@@ -1,0 +1,20 @@
+﻿ID,Requirement,Status
+FR-01,"Display a home introduction, portrait and language selector.",PROPOSED
+FR-02,"Provide biography and education including KBTU, major and previous school.",PROPOSED
+FR-03,"Display completed subjects, interests, achievements, activities and experience.",PROPOSED
+FR-04,Show a project with an explanation and truthful development status.,PROPOSED
+FR-05,Display future plans and a short privacy statement.,PROPOSED
+FR-06,Provide Instagram and Telegram contact links.,PROPOSED
+FR-07,"Switch all essential content and metadata between English, Russian and Kazakh, retaining section context.",PROPOSED
+FR-08,Provide section navigation with keyboard-operable links.,PROPOSED
+FR-09,"Calculate the arithmetic mean of numeric scores in 0–100, with reset and clear error feedback.",PROPOSED
+FR-10,Remember language locally when available; fall back safely without storage.,PROPOSED
+FR-11,Respect reduced-motion preference and keep content visible without animations.,PROPOSED
+NFR-01,"Responsive: no horizontal page overflow at 360, 768 and 1440 CSS px.",PROPOSED
+NFR-02,Usability: all sections and the language selector are reachable from navigation.,PROPOSED
+NFR-03,"Accessibility: semantic headings, labels, meaningful alt text, visible focus, keyboard support and WCAG AA contrast target.",PROPOSED
+NFR-04,"Privacy: no student ID, home address, phone number, private documents or stored scores on public website.",PROPOSED
+NFR-05,"Security: HTTPS deployment, no exposed secrets, validate score input and render user data as text.",PROPOSED
+NFR-06,Performance: optimized image and no unnecessary dependencies; aim for <= 1 MB initial transferred resources.,PROPOSED
+NFR-07,"Maintainability: separate content, styles and behavior; meaningful commits, README and repository instructions.",PROPOSED
+NFR-08,Dependability: core content is available if animation or storage fails; external links and assets are checked.,PROPOSED

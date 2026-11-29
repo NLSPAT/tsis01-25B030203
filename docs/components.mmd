@@ -1,0 +1,31 @@
+classDiagram
+    class PageShell {
+        +render()
+    }
+    class Navigation {
+        +jumpToSection(id)
+    }
+    class LanguageController {
+        +setLocale(locale)
+    }
+    class TranslationCatalog {
+        +get(locale, key)
+    }
+    class PreferenceStore {
+        +read()
+        +write(locale)
+    }
+    class MotionController {
+        +applyPreference()
+    }
+    class GradeCalculator {
+        +validate(scores)
+        +mean(scores)
+        +reset()
+    }
+    PageShell --> Navigation
+    PageShell --> LanguageController
+    PageShell --> MotionController
+    PageShell --> GradeCalculator
+    LanguageController --> TranslationCatalog
+    LanguageController --> PreferenceStore

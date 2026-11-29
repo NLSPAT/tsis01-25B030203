@@ -1,0 +1,15 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as Language selector
+    participant App as Site controller
+    participant Content as Translation catalog
+    participant Store as Browser storage
+    Visitor->>UI: Choose language
+    UI->>App: Request language change
+    App->>Content: Load selected locale
+    Content-->>App: Localized strings
+    App->>App: Update text, title, lang; retain section
+    opt Storage available
+        App->>Store: Save preference
+    end
+    App-->>Visitor: Display localized section

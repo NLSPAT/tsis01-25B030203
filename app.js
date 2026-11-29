@@ -56,6 +56,9 @@ document.querySelectorAll('[data-lang]').forEach(el => el.addEventListener('clic
 let saved = 'en';
 try { saved = localStorage.getItem('portfolio-language') || 'en'; } catch { /* storage optional */ }
 setLanguage(allowed.includes(saved) ? saved : 'en');
+document.querySelector('.skip').addEventListener('click', () => {
+  byId('main').focus({preventScroll:true});
+});
 const form = byId('calculator');
 const scores = [...form.querySelectorAll('input')];
 form.addEventListener('submit',event => {
@@ -63,12 +66,15 @@ form.addEventListener('submit',event => {
   const values = scores.map(input => input.value.trim() === '' ? NaN : input.valueAsNumber);
   const invalid = values.map((n,i) => scores[i].validity.badInput || (i === 2 && scores[i].value === "" ? false : !Number.isFinite(n) || n < 0 || n > 100));
   const entered = values.filter(Number.isFinite);
-  scores.forEach((input,i) => input.setAttribute('aria-invalid',String(invalid[i])));
+  scores.forEach((input,i) => {
+    input.setAttribute('aria-invalid',String(invalid[i]));
+    input.setAttribute('aria-describedby',invalid[i] ? 'score-hint result' : 'score-hint');
+  });
   calculatorState = invalid.some(Boolean) ? {kind:'validation'} : {kind:'value',value:entered.reduce((a,b)=>a+b,0)/entered.length};
   renderResult();
   if (invalid.some(Boolean)) scores[invalid.indexOf(true)].focus();
 });
-form.addEventListener('reset',() => {calculatorState={kind:'ready'};scores.forEach(input=>input.removeAttribute('aria-invalid'));renderResult();});
+form.addEventListener('reset',() => {calculatorState={kind:'ready'};scores.forEach(input=>{input.removeAttribute('aria-invalid');input.setAttribute('aria-describedby','score-hint');});renderResult();});
 // Motion enhances the experience; no essential content starts hidden.
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 if ('IntersectionObserver' in window && !reduceMotion.matches) {

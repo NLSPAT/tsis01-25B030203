@@ -7,3 +7,17 @@
   .topbar nav a { min-height: 36px; display: inline-flex; align-items: center; }
   .languages button { min-height: 44px; }
 }
+
+/* Iteration 3: keyboard access and clearer interactive controls. */
+.skip { position: fixed; top: 12px; transform: translateY(calc(-100% - 20px)); }
+.skip:focus { transform: none; }
+#main:focus-visible { outline: 3px solid #ffda9e; outline-offset: -3px; }
+.languages button { min-width: 44px; min-height: 44px; }
+input[aria-invalid=true] { border: 2px solid #ff8ca8; }
+@media (max-width: 1000px) {
+  .topbar nav a { min-height: 44px; }
+}
+@media (forced-colors: active) {
+  .languages button[aria-pressed=true] { outline: 2px solid Highlight; outline-offset: -3px; }
+  input[aria-invalid=true] { outline: 2px dashed CanvasText; }
+}

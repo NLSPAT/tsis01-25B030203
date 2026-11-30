@@ -1,20 +1,38 @@
-﻿ID,Requirement,Status
-FR-01,"Display a home introduction, portrait and language selector.",PROPOSED
-FR-02,"Provide biography and education including KBTU, major and previous school.",PROPOSED
-FR-03,"Display completed subjects, interests, achievements, activities and experience.",PROPOSED
-FR-04,Show a project with an explanation and truthful development status.,PROPOSED
-FR-05,Display future plans and a short privacy statement.,PROPOSED
-FR-06,Provide Instagram and Telegram contact links.,PROPOSED
-FR-07,"Switch all essential content and metadata between English, Russian and Kazakh, retaining section context.",PROPOSED
-FR-08,Provide section navigation with keyboard-operable links.,PROPOSED
-FR-09,"Calculate the arithmetic mean of numeric scores in 0–100, with reset and clear error feedback.",PROPOSED
-FR-10,Remember language locally when available; fall back safely without storage.,PROPOSED
-FR-11,Respect reduced-motion preference and keep content visible without animations.,PROPOSED
-NFR-01,"Responsive: no horizontal page overflow at 360, 768 and 1440 CSS px.",PROPOSED
-NFR-02,Usability: all sections and the language selector are reachable from navigation.,PROPOSED
-NFR-03,"Accessibility: semantic headings, labels, meaningful alt text, visible focus, keyboard support and WCAG AA contrast target.",PROPOSED
-NFR-04,"Privacy: no student ID, home address, phone number, private documents or stored scores on public website.",PROPOSED
-NFR-05,"Security: HTTPS deployment, no exposed secrets, validate score input and render user data as text.",PROPOSED
-NFR-06,Performance: optimized image and no unnecessary dependencies; aim for <= 1 MB initial transferred resources.,PROPOSED
-NFR-07,"Maintainability: separate content, styles and behavior; meaningful commits, README and repository instructions.",PROPOSED
-NFR-08,Dependability: core content is available if animation or storage fails; external links and assets are checked.,PROPOSED
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Display a home introduction, portrait and language selector.",high,1
+FR-02,FR,,"Provide biography and education including KBTU, major and previous school.",high,1
+FR-03,FR,,"Display completed subjects, interests, achievements, activities and experience.",high,1
+FR-04,FR,,Show a project with an explanation and truthful development status.,high,1
+FR-05,FR,,Display future plans and a short privacy statement.,high,1
+FR-06,FR,,Provide Instagram and Telegram contact links.,high,1
+FR-07,FR,,"Switch all essential content and metadata between English, Russian and Kazakh, retaining section context.",high,1
+FR-08,FR,,Provide section navigation with keyboard-operable links.,high,1
+FR-09,FR,,"Calculate the arithmetic mean of numeric scores in 0–100, with reset and clear error feedback.",high,1
+FR-10,FR,,Remember language locally when available; fall back safely without storage.,high,1
+FR-11,FR,,Respect reduced-motion preference and keep content visible without animations.,high,2
+NFR-01,NFR,,"Responsive: no horizontal page overflow at 375, 768 and 1440 CSS px.",high,1
+NFR-02,NFR,,Usability: all sections and the language selector are reachable from navigation.,high,1
+NFR-03,NFR,,"Accessibility: semantic headings, labels, meaningful alt text, visible focus, keyboard support and WCAG AA contrast target.",high,2
+NFR-04,NFR,,"Privacy: no student ID in runtime, home address, phone number, private documents or stored scores on public website.",high,1
+NFR-05,NFR,,"Security: HTTPS deployment, no exposed secrets, validate score input and render user data as text.",high,1
+NFR-06,NFR,,Performance: optimized image and no unnecessary dependencies; aim for <= 1 MB initial transferred resources.,high,1
+NFR-07,NFR,,"Maintainability: separate content, styles and behavior; meaningful commits, README and repository instructions.",high,1
+NFR-08,NFR,,Dependability: core content is available if animation or storage fails; external links and assets are checked.,high,1
+US-01,US,FR-02,"As a Visitor, I want to learn about the student so that I can understand his educational background.",high,1
+AC-01,AC,US-01,"Given the home page, when I navigate to Education, then I see KBTU, major and school.",high,1
+US-02,US,FR-03,"As a Visitor, I want to read interests, work and future plans so that I can understand the person beyond university.",high,1
+AC-02,AC,US-02,"Given the site, when I navigate to these sections, then the factual content and privacy statement are present.",high,1
+US-03,US,FR-07,"As a Multilingual visitor, I want to switch languages so that I can read in my preferred language.",high,1
+AC-03,AC,US-03,"Given a section, when I switch EN/RU/KK, then content, labels, metadata and document language change and the section remains selected.",high,1
+US-04,US,FR-08,"As a Mobile visitor, I want to browse on a small screen so that I can read without horizontal scrolling.",high,1
+AC-04,AC,US-04,"Given a 360 px viewport, when I browse every section, then navigation and content fit the screen.",high,1
+US-05,US,FR-06,"As a Visitor, I want to use professional contact links so that I can contact the owner without private data.",high,1
+AC-05,AC,US-05,"Given Contact, when I open either link, then it targets the intended public profile and no restricted personal data is published.",high,1
+US-06,US,FR-09,"As a Learner, I want to calculate an average score so that I can check a simple calculation.",high,1
+AC-06,AC,US-06,"Given scores 70 and 90, when I calculate, then the result is 80; invalid input shows a localized error and reset clears all fields.",high,1
+US-07,US,NFR-03,"As a Keyboard or motion-sensitive visitor, I want to browse comfortably so that I can use the site without unnecessary motion.",high,2
+AC-07,AC,US-07,"Given keyboard navigation and reduced motion, when I browse, then focus is visible, labels are meaningful, and nonessential motion is disabled.",high,2
+US-08,US,FR-10,"As a Returning visitor, I want to retain language preference so that I can avoid selecting it repeatedly.",high,1
+AC-08,AC,US-08,"Given a chosen language, when I reload, then it is restored when storage works; when storage is unavailable, the site still loads safely.",high,1
+US-09,US,NFR-07,"As a Maintainer, I want to reproduce and release the site so that I can keep it reliable.",high,2
+AC-09,AC,US-09,"Given a release candidate, when I inspect the repository and deployed HTTPS URL, then docs, asset paths, backups and performance checks are available.",high,2

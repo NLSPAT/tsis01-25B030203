@@ -1,0 +1,2 @@
+# Static checks, 30 November 2026
+Checked local candidate: all 3 language test IDs; all 8 content section markers; charset/viewport/title; image alt; language handler assigns document.documentElement.lang; localStorage read/write within try/catch. Runtime source contains no student ID. Local Chromium navigation was blocked by environment (ERR_BLOCKED_BY_ADMINISTRATOR); no real-browser result from the marker revision.

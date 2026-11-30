@@ -1,0 +1,6 @@
+[
+  [
+    "error",
+    "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://portfolio.test/\nCall log:\n  - navigating to \"https://portfolio.test/\", waiting until \"networkidle\"\n"
+  ]
+]

@@ -1,0 +1,23 @@
+{
+  "student_id": "25B030203",
+  "full_name": "Meiirim Karken",
+  "group": "N/A",
+  "site_url": "https://meiirimkarken.freedev.app/",
+  "repo_url": "https://github.com/NLSPAT/tsis01-25B030203",
+  "release_tag": "v1.0",
+  "vibe_platform": "ChatGPT",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "The v1.0 tag and final hosted marker update must be verified by the student before submission.",
+    "No formal teacher checkpoint approvals or independently confirmed tester quotation supplied.",
+    "No measured Lighthouse/WCAG audit, blocked-storage or exact 375 px browser result; local browser navigation blocked.",
+    "Degree programme translations are working translations; verify official wording.",
+    "AI evidence is a transcription of the visible chat; no standalone vibe project URL or original chat export supplied."
+  ]
+}

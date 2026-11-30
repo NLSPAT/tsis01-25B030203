@@ -1,0 +1,4 @@
+Repository: https://github.com/NLSPAT/tsis01-25B030203
+Course release: https://github.com/NLSPAT/tsis01-25B030203/releases/tag/v1.0 (create before submission)
+Vibe platform: ChatGPT
+Vibe project URL: not available; conversation-based workflow, no separate project link supplied.

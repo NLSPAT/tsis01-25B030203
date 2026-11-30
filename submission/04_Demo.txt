@@ -1,0 +1,9 @@
+URL: https://meiirimkarken.freedev.app/
+Commit: v1.0
+Test credentials: not required
+Known limitations:
+- The v1.0 tag and final hosted marker update must be verified by the student before submission.
+- No formal teacher checkpoint approvals or independently confirmed tester quotation supplied.
+- No measured Lighthouse/WCAG audit, blocked-storage or exact 375 px browser result; local browser navigation blocked.
+- Degree programme translations are working translations; verify official wording.
+- AI evidence is a transcription of the visible chat; no standalone vibe project URL or original chat export supplied.
